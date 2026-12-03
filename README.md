@@ -2,20 +2,29 @@
 
 **Compile any tool's documentation into verified agent skills.**
 
-Standard library focused. MCP server included.
+Standard-library focused. Designed with MCP in mind.
+
+---
 
 ## Overview
-Skillsmith helps transform tool documentation into clean, structured skills that AI agents can reliably use through the Model Context Protocol (MCP).
 
-## Features
-- Documentation → Skill conversion pipeline
-- Schema validation
-- Lightweight and dependency-conscious design
-- MCP-ready output
+Skillsmith aims to turn tool documentation into clean, structured skills that AI agents can reliably use.
 
-## Project Status
-This repository is the foundation for more advanced skill forging tools. See also:
-- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
+---
+
+## Related Projects
+
+- [awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills) — Ready-to-use MCP skills
+- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge) — Skill forging tools
+
+---
+
+## Status
+
+Foundation stage.
+
+---
 
 ## License
+
 MIT
